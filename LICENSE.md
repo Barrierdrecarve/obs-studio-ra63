@@ -1,4 +1,4 @@
-# 
+# Automatique Vegas Pro pour PC exécuteur est le meilleur Vegas Pro pour PC exécuteur avec mixage et coupe automatique. Sécurisé, fiable et optimisé pour des performances maximales.
 
 
 
